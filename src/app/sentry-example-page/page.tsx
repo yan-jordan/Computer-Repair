@@ -1,7 +1,5 @@
 "use client"
 
-import { error } from "console"
-
 export default function Page() {
-  throw new Error("thiiss isss errrrpr")
+      throw new Error("this is a new error")
 }

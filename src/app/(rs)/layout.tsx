@@ -1,5 +1,4 @@
 import Header from "@/components/ui/Header"
-import NavButton from "@/components/ui/NavButton";
 
 export default function RSLayout({children}: {children: React.ReactNode}){
     return(

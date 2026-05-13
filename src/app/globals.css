@@ -118,12 +118,14 @@
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
 }
+
 .bg-main{
   background-image: url('/images/home-img.jpg');
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
 }
+
 @keyframes appear {
     0%{
         opacity: 0;
@@ -132,6 +134,7 @@
       opacity: 1;
     }
 }
+
 @keyframes slide {
   0%{
       transform: translateX(-100%);
